@@ -18,6 +18,7 @@ const ReminderNotification: React.FC<ReminderNotificationProps> = ({
   onClose,
   onMarkDone
 }) => {
+    console.log(reminder , "this isthe reninber")
   return (
     <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/50 p-4">
       <div className="w-full max-w-md bg-red-50 border border-red-200 rounded-xl shadow-2xl animate-fade-in">

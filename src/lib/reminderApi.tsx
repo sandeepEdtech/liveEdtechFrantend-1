@@ -49,7 +49,7 @@ export const reminderApi = {
     const requestBody = payload.action === 'done' 
       ? { action: 'done' }
       : { action: 'snooze', snoozeUntil: payload.snoozeUntil };
-    
+    console.log("thins is id " , reminderId)
     const response = await api.patch(`/reminders/${reminderId}`, requestBody);
     return response.data;
   },
